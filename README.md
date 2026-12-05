@@ -37,7 +37,7 @@ Sign in with one of the demo accounts on the login screen (password `demo1234`):
 
 ## Tech
 
-React 19, TypeScript, Vite, SQLite (sql.js), Web Crypto, Recharts, lucide icons. Built and deployed to GitHub Pages with GitHub Actions.
+React 19, TypeScript, Vite, SQLite (sql.js), Web Crypto, Recharts, lucide icons.
 
 ```bash
 npm install
