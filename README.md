@@ -1,6 +1,6 @@
 # Switchboard: AI inbox triage for service businesses
 
-**Live demo:** https://shayan-2k1.github.io/ai-lead-triage/
+**Run it locally:** `npm install && npm run dev` (the hosted demo has been taken down).
 
 Home service companies get messages from web forms, email, SMS and missed-call transcripts all day. Someone has to read each one, work out whether it's an emergency, a sales lead or a billing question, and pass it to the right person. Emergencies sit in the same pile as vendor spam, and good leads wait hours for a reply.
 
